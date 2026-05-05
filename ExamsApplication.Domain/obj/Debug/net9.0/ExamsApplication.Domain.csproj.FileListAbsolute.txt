@@ -1,0 +1,12 @@
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\bin\Debug\net9.0\ExamsApplication.Domain.deps.json
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\bin\Debug\net9.0\ExamsApplication.Domain.dll
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\bin\Debug\net9.0\ExamsApplication.Domain.pdb
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ExamsApplication.Domain.csproj.AssemblyReference.cache
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ExamsApplication.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ExamsApplication.Domain.AssemblyInfoInputs.cache
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ExamsApplication.Domain.AssemblyInfo.cs
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ExamsApplication.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ExamsApplication.Domain.dll
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\refint\ExamsApplication.Domain.dll
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ExamsApplication.Domain.pdb
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Domain\obj\Debug\net9.0\ref\ExamsApplication.Domain.dll

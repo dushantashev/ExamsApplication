@@ -1,0 +1,15 @@
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\bin\Debug\net9.0\ExamsApplication.Repository.deps.json
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\bin\Debug\net9.0\ExamsApplication.Repository.dll
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\bin\Debug\net9.0\ExamsApplication.Repository.pdb
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\bin\Debug\net9.0\ExamsApplication.Domain.dll
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\bin\Debug\net9.0\ExamsApplication.Domain.pdb
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApplication.Repository.csproj.AssemblyReference.cache
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApplication.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApplication.Repository.AssemblyInfoInputs.cache
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApplication.Repository.AssemblyInfo.cs
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApplication.Repository.csproj.CoreCompileInputs.cache
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApp.CFADEA77.Up2Date
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApplication.Repository.dll
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\refint\ExamsApplication.Repository.dll
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ExamsApplication.Repository.pdb
+C:\Users\Dushan\Pictures\ExamsApplication\ExamsApplication.Repository\obj\Debug\net9.0\ref\ExamsApplication.Repository.dll
